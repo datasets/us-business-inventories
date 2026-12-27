@@ -17,9 +17,9 @@ These figures run to October 2026. Those for 2019 are averages of the year.
 ## Caveats
 
 - **Months of stock is stock divided by one month's sales.** Stock is mostly valued at cost and sales at selling prices, so goods last longer than the figure suggests, above all in shops.
-- **Dollars are not adjusted for inflation.** Months of stock is affected less, but not free of it: for wholesalers, prices explain about a third of the past year's fall.
+- **Dollars are not adjusted for inflation.** Months of stock is affected less, but not free of it: for wholesalers, prices explain nearly half of the fall in the year to October 2026, going by the price-adjusted ratios of the US Bureau of Economic Analysis.
 - **Figures are adjusted for season**, so the build-up before Christmas is smoothed out.
-- **The newest months are estimates from a survey** and are revised, sometimes by a lot. The figure for drink wholesalers in August 2026 went from 1.67 to 1.81 in one revision. Older years are usually revised once a year.
+- **The newest months are estimates from a survey** and are revised, sometimes by a lot. The figure for drink wholesalers in July 2026 was first published as 1.66 and has since become 1.80. Older years are usually revised once a year.
 - **Wholesale leaves out the sales offices that manufacturers run themselves.**
 - **The total counts some goods more than once**, as they pass from factory to wholesaler to shop. Factories' stock includes materials and unfinished goods.
 - **The kinds of shop are a selection** and don't add up to all retailers. Department stores are also part of general merchandise stores.
