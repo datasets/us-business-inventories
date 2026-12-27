@@ -11,7 +11,7 @@ factcheck: independent agent, 27 December 2026
 
 Page: https://datahub.io/core/us-business-inventories
 
-Hook: American drink wholesalers hold a third more stock than in 2019.
+Hook: American drink wholesalers hold a third more stock for their sales than in 2019.
 
 One line: How much stock US factories, wholesalers and shops hold, and how much they sell, month by month since 1992.
 
@@ -22,7 +22,7 @@ Credit: Source: US Census Bureau.
 
 Never: call the record in dollars a record after inflation; say why drink stocks rose, the data don't show it.
 
-Companion story angle: Why is unsold drink piling up in American warehouses?
+Companion story angle: Why do American drink wholesalers hold so much stock?
 
 ## bluesky
 
