@@ -59,7 +59,7 @@ if live: assert (datetime.date.today() - datetime.date.fromisoformat(months[-1])
 rows = []; f = lambda m, c, t: float(V[m, c, t])
 for m in months:
     for t in ("SM", "IM"): assert abs(sum(f(m, c, t) for c in ("MNFCTR", "WHLSLR", "RETAIL")) - f(m, "TOTBUS", t)) <= 3, ("parts do not add up", m, t)
-    for t, code in (("SM", W), ("IM", W)): s = sum(f(m, c, t) for c in GROUPS["MWTS"]); assert abs(s / f(m, "WHLSLR", t) - 1) < 0.02, ("wholesale survey does not match the total", m, t)
+    for t in ("SM", "IM"): assert abs(sum(f(m, c, t) for c in GROUPS["MWTS"]) / f(m, "WHLSLR", t) - 1) < 0.06, ("wholesale survey does not match the total", m, t)   # the yearly revision reaches the survey some weeks before the combined report
     for report in GROUPS.values():
         for c, (_, name, sector) in report.items():
             s, i, r = f(m, c, "SM"), f(m, c, "IM"), f(m, c, "IR"); assert s > 0 and i > 0 and abs(i / s - r) <= 0.006 + (0.02 * r if r > 5 else 0), ("ratio does not match", m, c, i / s, r)
